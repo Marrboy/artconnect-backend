@@ -1,0 +1,3 @@
+INSERT INTO public."Events" (title,description,"date","location","imageUrl",price,"organizerName","UserId","createdAt","updatedAt","time") VALUES
+	 ('csa','','2025-12-12','jemursari gang 1','https://res.cloudinary.com/ddfbwr43b/image/upload/v1765474819/artconnect_karya/y1ht8kyg4gl369tgjrdi.jpg',45,'Admin',1,'2025-12-12 00:40:19.245+07','2025-12-12 00:40:19.245+07',NULL),
+	 ('csa','saca','2025-12-12','jemursari gang 1','https://res.cloudinary.com/ddfbwr43b/image/upload/v1765475261/artconnect_karya/pcenaatmkxwyzmouxrje.jpg',45,'Admin',1,'2025-12-12 00:47:41.223+07','2025-12-12 00:47:41.223+07','00:33');
